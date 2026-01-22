@@ -1,0 +1,159 @@
+body{
+  background-color: black;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  
+}
+
+main{
+  background-image: url(https://static.vecteezy.com/system/resources/thumbnails/042/960/123/small_2x/ai-generated-gamepad-in-the-hands-of-a-gamer-on-a-technological-background-neon-lighting-video-games-online-with-friends-winnings-prizes-fun-entertainment-youth-culture-virtual-reality-photo.jpg);
+  background-size: fill;
+  height: 100vh;
+  width: 100vw;
+  color: white;
+}
+main.box{
+ height: 91vh;
+ width: 100vw;
+ 
+}
+nav{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: rgb(205, 203, 203);
+  padding: 20px;
+}
+span{
+ padding: 20px;
+ font-size: 20px;
+
+}
+div.box{
+  text-align: center;
+  padding: 90px;
+  
+}
+h1{
+ font-size: 70px;
+ 
+}
+
+p{
+  color: rgb(205, 203, 203);
+  font-size: 20px;
+}
+div.navbar{
+  margin-left: 35vw;
+  bottom: 40px;
+  position: relative;
+}
+h2{
+  color: rgb(209, 207, 207);
+
+}
+div.box1{
+  padding: 20px;
+}
+button{
+  background-color: red;
+  border: 2px solid rgb(46, 45, 45);
+  border-radius: 7px;
+  padding: 5px;
+  color:black;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  
+}
+.items{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  padding: 10px;
+  text-align: center;
+  margin: 60px;
+ 
+  
+}
+.item-1{
+  border: 2px solid white;
+  border-radius: 5px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  
+  
+}
+.item-2{
+  border: 2px solid white;
+  border-radius: 5px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+
+  
+}
+.item-3{
+  border: 2px solid white;
+  border-radius: 5px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+
+  
+}
+.item-4{
+  border: 2px solid white;
+  border-radius: 5px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+
+  
+}
+.item-5{
+  border: 2px solid white;
+  border-radius: 5px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+
+}
+.item-6{
+  border: 2px solid white;
+  border-radius: 5px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+
+}
+.item-7{
+  border: 2px solid white;
+  border-radius: 5px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+.item-8{
+  border: 2px solid white;
+  border-radius: 5px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+h3{
+  color: white
+}
+.span1{
+  color: white
+}
+.grid1{
+  display: grid;
+  grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding: 50px;
+  max-height: 400px;
+  background-color: maroon;
+}
+.gr1{
+  display: grid;
+  grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+  
+}
+.gr2{
+  display: grid;
+  grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+  
+}
+.gr3{
+  text-align: center;
+}
